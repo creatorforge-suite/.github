@@ -1,17 +1,15 @@
-[![Twitch](https://img.shields.io/badge/Twitch-itsPixelIvy-blueviolet?logo=twitch)](https://twitch.tv/itspixelivy)
-[![Bluesky](https://img.shields.io/badge/Bluesky-itspixelivy.bsky.social-1DA1F2?logo=bluesky&logoColor=white)](https://bsky.app/profile/itspixelivy.bsky.social)
-[![YouTube](https://img.shields.io/badge/YouTube-itsPixelIvy-FF0000?logo=youtube)](https://youtube.com/@itspixelivy)
-
-## IvyCore
+## CreatorForge
 
 Stück für stück soll hier eine Open Source Suite für Content Creator entstehen.
 
 Auf der Suche nach..
 
-.. einem Twitch Overlay
+.. einem Twitch Overlay: [OverlayForge](https://github.com/creatorforge-suite/overlayforge)
 
-.. einem Blogging Tool
+.. einem Blogging Tool: [AnchorScribe](https://github.com/creatorforge-suite/anchorscribe)
 
-.. einem Social Media Scheduler
+.. einem Social Media Scheduler: [PulseForge](https://github.com/creatorforge-suite/pulseforge)
 
-All das und noch mehr soll hier entstehen, vieles davon im Stream auf Twitch. Schau doch mal vorbei :3
+.. einem Analyse-Tool für Postings: [GuideView](https://github.com/creatorforge-suite/GuideView)
+
+All das und noch mehr soll hier entstehen, teilweise auch auf Twitch im Stream.
