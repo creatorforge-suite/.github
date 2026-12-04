@@ -1,6 +1,5 @@
 [![Twitch](https://img.shields.io/badge/Twitch-itsPixelIvy-blueviolet?logo=twitch)](https://twitch.tv/itspixelivy)
 [![Bluesky](https://img.shields.io/badge/Bluesky-itspixelivy.bsky.social-1DA1F2?logo=bluesky&logoColor=white)](https://bsky.app/profile/itspixelivy.bsky.social)
-[![Stoat](https://img.shields.io/badge/Stoat_Server-PixelIvy-violet?logo=revolt.chat)](https://stt.gg/nkKrhE2G)
 [![YouTube](https://img.shields.io/badge/YouTube-itsPixelIvy-FF0000?logo=youtube)](https://youtube.com/@itspixelivy)
 
 ## IvyCore
